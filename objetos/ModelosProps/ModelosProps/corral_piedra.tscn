@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatPiedra"]
+albedo_color = Color(0.42, 0.4, 0.36, 1)
+roughness = 0.95
+
+[node name="CorralPiedra" type="Node3D"]
+
+[node name="MuroFondo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.45, 2)
+use_collision = true
+size = Vector3(6.25, 0.9, 0.25)
+material = SubResource("MatPiedra")
+
+[node name="MuroIzquierdo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.45, 0)
+use_collision = true
+size = Vector3(0.25, 0.9, 4.25)
+material = SubResource("MatPiedra")
+
+[node name="MuroDerecho" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.45, 0)
+use_collision = true
+size = Vector3(0.25, 0.9, 4.25)
+material = SubResource("MatPiedra")
+
+[node name="MuroFrenteIzq" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.8, 0.45, -2)
+use_collision = true
+size = Vector3(2.4, 0.9, 0.25)
+material = SubResource("MatPiedra")
+
+[node name="MuroFrenteDer" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.8, 0.45, -2)
+use_collision = true
+size = Vector3(2.4, 0.9, 0.25)
+material = SubResource("MatPiedra")

@@ -1,0 +1,44 @@
+# Modelos placeholder (CSG) para tu juego
+
+IMPORTANTE: no tengo una herramienta para generar mallas 3D realistas a partir
+de fotos. Lo que hice en cambio son modelos "de bloque" (blockout) usando
+geometría CSG nativa de Godot (cajas, cilindros, toros, esferas combinadas),
+con las proporciones aproximadas de tus imágenes de referencia. Sirven como
+placeholder funcional -con colisión ya incluida- mientras consigues o encargas
+modelos más detallados.
+
+## Cómo usarlos
+1. Copia toda esta carpeta `ModelosProps/` dentro de tu proyecto (por ejemplo
+   en `res://ModelosProps/`). Son escenas 100% autocontenidas: no dependen de
+   ningún otro archivo tuyo, así que puedes ponerlas donde quieras.
+2. En el editor, arrastra el `.tscn` que quieras (ej. `mochila.tscn`) a tu
+   nivel como cualquier otra escena instanciada.
+3. Todas ya tienen colisión real (`use_collision = true` en los CSG
+   principales), así que el jugador puede chocar/pararse sobre ellas sin que
+   tengas que agregar nada más.
+
+## Qué incluye cada una
+- `mochila.tscn` – mochila negra tipo Converse, con parche, tirantes y bolsillo.
+- `cama.tscn` – cama rústica de madera con base tipo mimbre/mallado.
+- `ropero.tscn` – ropero de dos puertas, tono verde-blanco desgastado.
+- `vasija.tscn` – jarra/vasija de barro con asa (te puede servir para la
+  "tierra del lugar del ataque" que mencionaste en la historia).
+- `horno_ladrillo.tscn` – horno de ladrillo exterior con dos ollas (azul y
+  amarilla) y hueco real para la leña (hecho con resta booleana CSG).
+- `llave_auto.tscn` – llave de auto con llavero de cuero (te puede servir como
+  el objeto "que lo identifique" que el protagonista debe buscar en su casa).
+- `pila_periodicos.tscn` – caja de cartón con periódicos amontonados
+  (incluye un rótulo 3D "RECICLAJE").
+
+## Si quieres modelos más realistas
+Estos son volúmenes simples, no tienen el detalle de tus fotos (textura de
+madera desgastada, cuero cosido, etc.). Para algo más fiel, te recomiendo:
+- Sketchfab (muchos modelos gratuitos con licencia CC, descargables en
+  .glb/.gltf, que puedes importar directo a Godot).
+- Poly Pizza (polypizza.com) – modelos low-poly gratis, ideales para el
+  estilo de tu juego.
+- Quaternius (quaternius.com) – packs low-poly gratuitos, buena calidad para
+  props de casa/muebles.
+
+Una vez tengas el modelo real (.glb/.fbx), puedo ayudarte a integrarlo en una
+escena con colisión igual que hice con las casas y ruinas.

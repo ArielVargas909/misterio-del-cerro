@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://ireibxb1tshh"]
+
+[ext_resource type="Script" uid="uid://cbucs07cty2yj" path="res://objetos/ModelosProps/ModelosProps/llave_auto.gd" id="1_0g5xd"]
+
+[sub_resource type="StandardMaterial3D" id="MatCarcasa"]
+albedo_color = Color(0.05, 0.05, 0.05, 1)
+roughness = 0.4
+
+[sub_resource type="StandardMaterial3D" id="MatMetal"]
+albedo_color = Color(0.75, 0.75, 0.78, 1)
+metallic = 0.8
+roughness = 0.25
+
+[sub_resource type="StandardMaterial3D" id="MatCuero"]
+albedo_color = Color(0.5, 0.28, 0.12, 1)
+roughness = 0.7
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+radius = 0.046875
+height = 0.19207764
+
+[node name="LlaveAuto" type="StaticBody3D" unique_id=317525 groups=["recogibles"]]
+script = ExtResource("1_0g5xd")
+
+[node name="Carcasa" type="CSGBox3D" parent="." unique_id=1314305650]
+transform = Transform3D(1, 0, 0, 0, 0.040493574, -0.9991798, 0, 0.9991798, 0.040493574, 0, 0.059595063, -0.009991796)
+use_collision = true
+size = Vector3(0.045, 0.08, 0.018)
+material = SubResource("MatCarcasa")
+
+[node name="Hoja" type="CSGBox3D" parent="." unique_id=1950710903]
+transform = Transform3D(1, 0, 0, 0, 0.040493574, -0.9991798, 0, 0.9991798, 0.040493574, 0, 0.056355577, -0.089926176)
+size = Vector3(0.012, 0.09, 0.003)
+material = SubResource("MatMetal")
+
+[node name="Argolla" type="CSGTorus3D" parent="." unique_id=1112240000]
+transform = Transform3D(0, 1, 0, -0.040493574, 0, -0.9991798, -0.9991798, 0, 0.040493574, 0.03, 0.06202468, 0.04995899)
+inner_radius = 0.012
+outer_radius = 0.02
+material = SubResource("MatMetal")
+
+[node name="TiraCuero" type="CSGBox3D" parent="." unique_id=1436911219]
+transform = Transform3D(1, 0, 0, 0, 0.040493574, -0.9991798, 0, 0.9991798, 0.040493574, 0.075, 0.06202468, 0.04995899)
+size = Vector3(0.05, 0.025, 0.008)
+material = SubResource("MatCuero")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1461530226]
+transform = Transform3D(1, 0, 0, 0, 0.028229734, -0.9996015, 0, 0.9996015, 0.028229734, 0, 0.052249167, -0.048264995)
+shape = SubResource("CapsuleShape3D_8w0r3")

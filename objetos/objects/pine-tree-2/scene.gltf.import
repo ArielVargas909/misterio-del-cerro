@@ -1,0 +1,69 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://chnsg2jmupfid"
+path="res://.godot/imported/scene.gltf-bdd0285663444843adc64f5d31d550bb.scn"
+
+[deps]
+
+source_file="res://objetos/objects/pine-tree-2/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-bdd0285663444843adc64f5d31d550bb.scn"]
+
+[params]
+
+nodes/root_type="StaticBody3D"
+nodes/root_name=""
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=0.00999999999999999
+nodes/import_as_skeleton_bones=true
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=false
+meshes/create_shadow_meshes=true
+meshes/light_baking=3
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"Pine_s_1_Material": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/pine-tree-2/textures/Pine_s_1_Material.tres",
+"use_external/path": "uid://dk6wbeu35ha7x"
+}
+},
+"meshes": {
+"Sketchfab_Scene_Pine_s_1__Pine_s_1_Material_0": {
+"generate/lightmap_uv": 0,
+"generate/lods": 0,
+"generate/shadow_meshes": 0,
+"lods/normal_merge_angle": 0.0,
+"save_to_file/enabled": true,
+"save_to_file/fallback_path": "res://objetos/arbol1.tres",
+"save_to_file/path": "uid://cyuwbh4y0x5u3"
+}
+},
+"nodes": {
+"PATH:Skeleton3D/Pine_s_1__Pine_s_1_Material_0/Pine_s_1__Pine_s_1_Material_0": {
+"generate/physics": true
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=0

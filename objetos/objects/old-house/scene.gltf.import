@@ -1,0 +1,119 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://8rkvtihjaha2"
+path="res://.godot/imported/scene.gltf-f20b8884cec61bde52879f41ca77ffec.scn"
+
+[deps]
+
+source_file="res://objetos/objects/old-house/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-f20b8884cec61bde52879f41ca77ffec.scn"]
+
+[params]
+
+nodes/root_type="StaticBody3D"
+nodes/root_name="old_house.tsnc"
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=0.7
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"Corpus": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-house/materials/Corpus.tres",
+"use_external/path": "uid://folkpkr74ic6"
+},
+"Input": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-house/materials/Input.tres",
+"use_external/path": "uid://bphvt24qscmvj"
+},
+"Other": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-house/materials/Other.tres",
+"use_external/path": "uid://dha4t7ogl0jmq"
+}
+},
+"nodes": {
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube/Cube_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_001/Cube_001_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_002/Cube_002_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_003/Cube_003_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_004/Cube_004_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_005/Cube_005_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_006/Cube_006_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_007/Cube_007_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_008/Cube_008_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_010/Cube_010_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_011/Cube_011_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_013/Cube_013_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_014/Cube_014_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_015/Cube_015_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_016/Cube_016_Other_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_019/Cube_019_Input_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cube_020/Cube_020_Input_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/c79f64e8624842f9a0fabeaf425a8c21_fbx/RootNode/Cylinder_034/Cylinder_034_Corpus_0": {
+"generate/physics": true
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=0

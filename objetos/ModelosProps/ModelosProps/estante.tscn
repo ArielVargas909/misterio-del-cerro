@@ -1,0 +1,65 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatMadera"]
+albedo_color = Color(0.33, 0.22, 0.13, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatBarro"]
+albedo_color = Color(0.58, 0.32, 0.16, 1)
+roughness = 0.8
+
+[node name="Estante" type="Node3D"]
+
+[node name="PanelFondo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -0.14)
+use_collision = true
+size = Vector3(0.9, 1.5, 0.02)
+material = SubResource("MatMadera")
+
+[node name="PanelIzquierdo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.44, 0.75, 0)
+use_collision = true
+size = Vector3(0.02, 1.5, 0.3)
+material = SubResource("MatMadera")
+
+[node name="PanelDerecho" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.44, 0.75, 0)
+use_collision = true
+size = Vector3(0.02, 1.5, 0.3)
+material = SubResource("MatMadera")
+
+[node name="TablaBaja" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+use_collision = true
+size = Vector3(0.9, 0.03, 0.3)
+material = SubResource("MatMadera")
+
+[node name="TablaMedia" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.95, 0)
+use_collision = true
+size = Vector3(0.9, 0.03, 0.3)
+material = SubResource("MatMadera")
+
+[node name="TablaAlta" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.48, 0)
+use_collision = true
+size = Vector3(0.9, 0.03, 0.3)
+material = SubResource("MatMadera")
+
+[node name="Vasija1" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.25, 0.46, 0)
+radius = 0.06
+height = 0.12
+material = SubResource("MatBarro")
+
+[node name="Vasija2" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.1, 0.44, -0.02)
+radius = 0.05
+height = 0.08
+material = SubResource("MatBarro")
+
+[node name="Vasija3" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, 1.02, 0)
+radius = 0.07
+height = 0.14
+material = SubResource("MatBarro")

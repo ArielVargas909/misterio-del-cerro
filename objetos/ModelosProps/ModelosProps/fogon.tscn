@@ -1,0 +1,92 @@
+[gd_scene load_steps=4 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatPiedra"]
+albedo_color = Color(0.35, 0.33, 0.3, 1)
+roughness = 0.95
+
+[sub_resource type="StandardMaterial3D" id="MatMetal"]
+albedo_color = Color(0.2, 0.19, 0.18, 1)
+roughness = 0.5
+metallic = 0.4
+
+[sub_resource type="StandardMaterial3D" id="MatOlla"]
+albedo_color = Color(0.15, 0.15, 0.16, 1)
+roughness = 0.4
+metallic = 0.5
+
+[node name="Fogon" type="Node3D"]
+
+[node name="Piedra1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.28, 0.08, 0)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra2" type="CSGBox3D" parent="."]
+transform = Transform3D(0.7, 0, 0.7, 0, 1, 0, -0.7, 0, 0.7, 0.2, 0.08, 0.2)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra3" type="CSGBox3D" parent="."]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 0.08, 0.28)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra4" type="CSGBox3D" parent="."]
+transform = Transform3D(0.7, 0, -0.7, 0, 1, 0, 0.7, 0, 0.7, -0.2, 0.08, 0.2)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra5" type="CSGBox3D" parent="."]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -0.28, 0.08, 0)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra6" type="CSGBox3D" parent="."]
+transform = Transform3D(-0.7, 0, -0.7, 0, 1, 0, 0.7, 0, -0.7, -0.2, 0.08, -0.2)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra7" type="CSGBox3D" parent="."]
+transform = Transform3D(0, 0, -1, 0, 1, 0, 1, 0, 0, 0, 0.08, -0.28)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="Piedra8" type="CSGBox3D" parent="."]
+transform = Transform3D(0.7, 0, 0.7, 0, 1, 0, -0.7, 0, 0.7, 0.2, 0.08, -0.2)
+use_collision = true
+size = Vector3(0.14, 0.16, 0.14)
+material = SubResource("MatPiedra")
+
+[node name="PataTripode1" type="CSGBox3D" parent="."]
+transform = Transform3D(0.94, 0.2, 0, -0.2, 0.94, 0, 0, 0, 1, 0.15, 0.25, 0)
+size = Vector3(0.02, 0.5, 0.02)
+material = SubResource("MatMetal")
+
+[node name="PataTripode2" type="CSGBox3D" parent="."]
+transform = Transform3D(0.7, 0.15, 0.7, -0.15, 0.99, 0, -0.7, -0.1, 0.7, -0.08, 0.25, 0.13)
+size = Vector3(0.02, 0.5, 0.02)
+material = SubResource("MatMetal")
+
+[node name="PataTripode3" type="CSGBox3D" parent="."]
+transform = Transform3D(0.7, 0.15, -0.7, -0.15, 0.99, 0, 0.7, -0.1, 0.7, -0.08, 0.25, -0.13)
+size = Vector3(0.02, 0.5, 0.02)
+material = SubResource("MatMetal")
+
+[node name="Olla" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.52, 0)
+radius = 0.13
+height = 0.14
+material = SubResource("MatOlla")
+
+[node name="Fuego" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.12, 0)
+light_color = Color(1, 0.55, 0.2, 1)
+light_energy = 2.0
+omni_range = 5.0

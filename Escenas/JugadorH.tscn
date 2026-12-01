@@ -1,0 +1,188 @@
+[gd_scene format=3 uid="uid://cmua4ijfex8q2"]
+
+[ext_resource type="Script" uid="uid://mrdfufcr3l5t" path="res://Escenas/jugador_h.gd" id="1_3b2px"]
+[ext_resource type="PackedScene" uid="uid://cx7t7a25cbknj" path="res://Personajes/ProtaHumano.fbx" id="1_ay3fp"]
+[ext_resource type="Animation" uid="uid://c8igi2n05iqwd" path="res://Personajes/movimientos/jump.res" id="3_3b2px"]
+[ext_resource type="Animation" uid="uid://dvuubk1qmxn16" path="res://Personajes/movimientos/walk.res" id="4_3b2px"]
+[ext_resource type="Animation" uid="uid://dpkp4e4r5n2tn" path="res://Personajes/movimientos/run.res" id="4_het53"]
+[ext_resource type="Animation" uid="uid://cbjoxjjdso8d1" path="res://Personajes/movimientos/stop.res" id="5_het53"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+radius = 0.2685547
+height = 1.7529297
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_r85s4"]
+_data = {
+&"jump": ExtResource("3_3b2px")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_ilyra"]
+_data = {
+&"run": ExtResource("4_het53")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_jgura"]
+_data = {
+&"stop": ExtResource("5_het53")
+}
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_6m17y"]
+_data = {
+&"walk": ExtResource("4_3b2px")
+}
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_het53"]
+animation = &"jump/jump"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_r85s4"]
+animation = &"run/run"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_805he"]
+animation = &"stop/stop"
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_3b2px"]
+animation = &"walk/walk"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_ilyra"]
+advance_mode = 2
+advance_condition = &"is_running"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_cl8vb"]
+advance_mode = 2
+advance_condition = &"is_walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_rg83h"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_m5ud5"]
+advance_mode = 2
+advance_condition = &"is_walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_wkouo"]
+advance_mode = 2
+advance_condition = &"is_idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_r85s4"]
+advance_mode = 2
+advance_condition = &"is_jumping"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_6m17y"]
+advance_mode = 2
+advance_condition = &"is_jumping"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_jgura"]
+advance_mode = 2
+advance_condition = &"is_walking"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_het53"]
+advance_mode = 2
+advance_condition = &"is_idle"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_re68d"]
+advance_mode = 2
+advance_condition = &"is_running"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_805he"]
+advance_mode = 2
+advance_condition = &"is_running"
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_4ohej"]
+states/End/position = Vector2(668, 90.56)
+states/Start/position = Vector2(62.4, 101.759995)
+states/jump_jump/node = SubResource("AnimationNodeAnimation_het53")
+states/jump_jump/position = Vector2(509.26022, 87.2)
+states/run_run/node = SubResource("AnimationNodeAnimation_r85s4")
+states/run_run/position = Vector2(366, 171.2)
+states/stop_stop/node = SubResource("AnimationNodeAnimation_805he")
+states/stop_stop/position = Vector2(205.10754, 90.2336)
+states/walk_walk/node = SubResource("AnimationNodeAnimation_3b2px")
+states/walk_walk/position = Vector2(365.36, 60)
+transitions = ["walk_walk", "run_run", SubResource("AnimationNodeStateMachineTransition_ilyra"), "run_run", "walk_walk", SubResource("AnimationNodeStateMachineTransition_cl8vb"), "Start", "stop_stop", SubResource("AnimationNodeStateMachineTransition_rg83h"), "stop_stop", "walk_walk", SubResource("AnimationNodeStateMachineTransition_m5ud5"), "run_run", "stop_stop", SubResource("AnimationNodeStateMachineTransition_wkouo"), "walk_walk", "jump_jump", SubResource("AnimationNodeStateMachineTransition_r85s4"), "run_run", "jump_jump", SubResource("AnimationNodeStateMachineTransition_6m17y"), "jump_jump", "walk_walk", SubResource("AnimationNodeStateMachineTransition_jgura"), "walk_walk", "stop_stop", SubResource("AnimationNodeStateMachineTransition_het53"), "stop_stop", "run_run", SubResource("AnimationNodeStateMachineTransition_re68d"), "jump_jump", "run_run", SubResource("AnimationNodeStateMachineTransition_805he")]
+graph_offset = Vector2(24.860243, 0)
+
+[node name="JugadorH" type="CharacterBody3D" unique_id=1623986279]
+script = ExtResource("1_3b2px")
+velocidad = 3.0
+velocidad_correr = 5.0
+regen_por_segundo = 10.0
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=177454727]
+transform = Transform3D(-0.99996924, 0, -0.007838978, 0, 1, 0, 0.007838979, 0, -0.99996924, -0.00029876828, 1.5488727, 0.46847254)
+current = true
+fov = 63.806866
+far = 60.0
+
+[node name="ManoItem" type="Node3D" parent="Camera3D" unique_id=371703383]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.2, -0.2, -0.4)
+
+[node name="RayCastRecoger" type="RayCast3D" parent="Camera3D" unique_id=885385483]
+target_position = Vector3(0, 0, -3)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1832586394]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0029473603, 0.75635153, 0.02251099)
+shape = SubResource("CapsuleShape3D_8w0r3")
+
+[node name="ProtaHumano" parent="." unique_id=2108082300 instance=ExtResource("1_ay3fp")]
+
+[node name="Game_engine" parent="ProtaHumano" index="0" unique_id=487717787]
+transform = Transform3D(0.9993185, -0.024282442, 0.027799703, 0.021720713, 0.99579376, 0.08900827, -0.029844115, -0.08834376, 0.99564284, 0.019869976, 0.0016612053, 0.13102648)
+
+[node name="Skeleton3D" parent="ProtaHumano/Game_engine" index="0" unique_id=1422692336]
+bones/1/rotation = Quaternion(0.58681893, 0.394517, 0.5868189, -0.394517)
+bones/2/rotation = Quaternion(0.30297026, -0.016838575, -0.03660286, 0.952148)
+bones/3/rotation = Quaternion(-0.20658585, -0.0071911784, 0.0019793753, 0.9784001)
+bones/4/rotation = Quaternion(0.101962425, -0.00670951, -0.011601375, 0.994698)
+bones/5/rotation = Quaternion(-0.04569032, 0.17510207, -0.70360464, 0.6871624)
+bones/6/rotation = Quaternion(0.19091739, 0.23390512, -0.5821564, 0.7549391)
+bones/7/rotation = Quaternion(0.1643277, 0.07160657, 0.005956706, 0.9837853)
+bones/8/rotation = Quaternion(0.012258085, 0.33084905, -0.0004937314, 0.94360405)
+bones/9/rotation = Quaternion(0.09794452, 0.5456164, -0.06147646, 0.8300183)
+bones/10/rotation = Quaternion(0.065598324, 0.02535717, 0.059440784, 0.9957513)
+bones/12/rotation = Quaternion(0.089671776, 0.48044172, -0.071562536, 0.8694904)
+bones/13/rotation = Quaternion(0.23591924, 0.02543623, 0.15553199, 0.95890826)
+bones/15/rotation = Quaternion(0.13159059, 0.32902384, -0.090786636, 0.93069065)
+bones/16/rotation = Quaternion(0.31291604, 0.01275239, 0.07917187, 0.9463894)
+bones/18/rotation = Quaternion(0.15354028, 0.42125025, -0.07625496, 0.8905946)
+bones/19/rotation = Quaternion(0.27735838, 0.034559574, 0.14328803, 0.9493927)
+bones/21/rotation = Quaternion(0.000123553, 0.9557837, 0.12921466, 0.2641615)
+bones/22/rotation = Quaternion(0.114476055, -0.11423193, 0.044514276, 0.9858321)
+bones/24/rotation = Quaternion(-0.016594864, -0.16502276, 0.7673814, 0.61936885)
+bones/25/rotation = Quaternion(0.09712473, -0.097817644, 0.57619935, 0.80560094)
+bones/26/rotation = Quaternion(0.11362369, -0.072189406, -0.005600755, 0.990882)
+bones/27/rotation = Quaternion(-0.019072212, -0.56700456, -0.15038688, 0.80964553)
+bones/28/rotation = Quaternion(0.49937668, -0.4666655, -0.1428958, 0.71584004)
+bones/29/rotation = Quaternion(0.3281676, -0.023040248, -0.5569073, 0.76264644)
+bones/31/rotation = Quaternion(0.51446193, -0.3618745, -0.07159075, 0.7741127)
+bones/32/rotation = Quaternion(0.4719393, -0.019142454, -0.44171578, 0.7627542)
+bones/34/rotation = Quaternion(0.5178052, -0.18661729, 0.040916506, 0.83389306)
+bones/35/rotation = Quaternion(0.618796, -0.0002532275, -0.18689866, 0.76299435)
+bones/37/rotation = Quaternion(0.5189247, -0.28711045, -0.022659525, 0.8048424)
+bones/38/rotation = Quaternion(0.54433626, -0.02414944, -0.3486225, 0.7626121)
+bones/40/rotation = Quaternion(-0.030972946, 0.91899246, 0.27451468, -0.28130993)
+bones/41/rotation = Quaternion(0.11983601, 0.029010272, -0.07117702, 0.9898139)
+bones/43/rotation = Quaternion(0.21731229, 0.018644989, 0.040066443, 0.97510123)
+bones/45/rotation = Quaternion(0.94890225, 0.05236023, -0.26898107, -0.15650035)
+bones/46/rotation = Quaternion(0.1517221, 0.24261536, -0.0115835685, 0.95811486)
+bones/47/rotation = Quaternion(-0.6013683, 0.02003944, -0.032563698, 0.7980565)
+bones/49/rotation = Quaternion(0.92790234, -0.124553904, 0.3342703, -0.10838434)
+bones/50/rotation = Quaternion(0.17273447, -0.2753748, 0.018422348, 0.94551164)
+bones/51/rotation = Quaternion(-0.5962378, 0.0012571, 0.00489921, 0.802792)
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1250335717]
+root_node = NodePath("../ProtaHumano")
+libraries/jump = SubResource("AnimationLibrary_r85s4")
+libraries/run = SubResource("AnimationLibrary_ilyra")
+libraries/stop = SubResource("AnimationLibrary_jgura")
+libraries/walk = SubResource("AnimationLibrary_6m17y")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=1885278562]
+root_node = NodePath("../ProtaHumano")
+tree_root = SubResource("AnimationNodeStateMachine_4ohej")
+advance_expression_base_node = NodePath("..")
+anim_player = NodePath("../AnimationPlayer")
+parameters/conditions/is_idle = false
+parameters/conditions/is_jumping = false
+parameters/conditions/is_running = false
+parameters/conditions/is_walking = false
+
+[editable path="ProtaHumano"]

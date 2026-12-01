@@ -1,0 +1,26 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatBarro"]
+albedo_color = Color(0.62, 0.35, 0.18, 1)
+roughness = 0.75
+
+[node name="Vasija" type="Node3D"]
+
+[node name="Cuerpo" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.11, 0)
+use_collision = true
+radius = 0.09
+height = 0.22
+material = SubResource("MatBarro")
+
+[node name="Cuello" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.25, 0)
+radius = 0.045
+height = 0.06
+material = SubResource("MatBarro")
+
+[node name="Asa" type="CSGTorus3D" parent="."]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.1, 0.16, 0)
+inner_radius = 0.02
+outer_radius = 0.05
+material = SubResource("MatBarro")

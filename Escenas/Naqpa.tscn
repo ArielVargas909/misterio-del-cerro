@@ -1,0 +1,26 @@
+[gd_scene format=3 uid="uid://d3naqpa5x001p"]
+
+[ext_resource type="Script" uid="uid://c1dp4in80wmbk" path="res://Escenas/naqpa.gd" id="1_naqpa"]
+[ext_resource type="AudioStream" uid="uid://c2ei6m8n11ego" path="res://Audios/SonidoS 4U - 🔴 sonidos FANTASMAS Halloween para ASUSTAR 🔴 cementerio MALDITO TERRORIFICO miedo y horror RUIDOS.wav" id="2_d6xxk"]
+[ext_resource type="PackedScene" uid="uid://d0j4bfiyixv5o" path="res://Personajes/Ñaqpa/Granny_style_ghost_ch_0520145914_texture_fbx/Granny_style_ghost_ch_0520145914_texture.fbx" id="2_naqpa"]
+[ext_resource type="AudioStream" uid="uid://d0y66b5yq87n7" path="res://Audios/FreeSoundEffects - Sonido Ambiente Terror ｜ Terror ｜ Efectos de Sonido para Videos de YouTube ｜ SIN COPYRIGHT.wav" id="3_xix2t"]
+[ext_resource type="AudioStream" uid="uid://bm345m1cnp0jp" path="res://Audios/Sonidos Chingones FX - Sonido de Susurro Tenebroso 🔊- Efecto de Sonido 👄.wav" id="4_wemut"]
+[ext_resource type="AudioStream" uid="uid://c4utjbm1n0xju" path="res://Audios/Sonidos Chingones FX - Susurro fantasmal 4 - efecto de sonido para videos de miedo.wav" id="5_j8yyg"]
+[ext_resource type="AudioStream" uid="uid://dqhng2abngwr7" path="res://Audios/ALP sounds - RUGIDO CRIATURA TERROR ｜｜ ALPsounds -- SONIDO MONSTRUO - FANTASMA.wav" id="6_xix2t"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+radius = 0.20507813
+height = 1.5054932
+
+[node name="Naqpa" type="CharacterBody3D" unique_id=177261613]
+script = ExtResource("1_naqpa")
+tiempo_reaccion_perro = 1.5
+sonidos_ambiente = Array[AudioStream]([ExtResource("2_d6xxk"), ExtResource("3_xix2t"), ExtResource("4_wemut"), ExtResource("5_j8yyg")])
+sonido_ataque_inminente = ExtResource("6_xix2t")
+
+[node name="Modelo" parent="." unique_id=830001123 instance=ExtResource("2_naqpa")]
+transform = Transform3D(-0.9998761, 0, 0.01574266, 0, 1, 0, -0.01574266, 0, -0.9998761, 0, 0, 0)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1709156943]
+transform = Transform3D(-0.2363983, 0, 0.97165626, 0, 1, 0, -0.97165626, 0, -0.2363983, 0.0058633834, -0.08633804, -0.027851343)
+shape = SubResource("CapsuleShape3D_8w0r3")

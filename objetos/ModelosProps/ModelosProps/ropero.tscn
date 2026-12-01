@@ -1,0 +1,42 @@
+[gd_scene format=3 uid="uid://b771dlp4rch0l"]
+
+[sub_resource type="StandardMaterial3D" id="MatCuerpo"]
+albedo_color = Color(0.32, 0.55, 0.5, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="MatPuerta"]
+albedo_color = Color(0.6727515, 0.4989751, 0.16433212, 1)
+roughness = 0.85
+
+[node name="Ropero" type="Node3D" unique_id=1729493029]
+
+[node name="Cuerpo" type="CSGBox3D" parent="." unique_id=1231219595]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+use_collision = true
+size = Vector3(1, 1.8, 0.5)
+material = SubResource("MatCuerpo")
+
+[node name="PuertaIzquierda" type="CSGBox3D" parent="." unique_id=865974580]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.24, 0.9, 0.255)
+size = Vector3(0.46, 1.7, 0.02)
+material = SubResource("MatPuerta")
+
+[node name="PuertaDerecha" type="CSGBox3D" parent="." unique_id=1258311840]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.24, 0.9, 0.255)
+size = Vector3(0.46, 1.7, 0.02)
+material = SubResource("MatPuerta")
+
+[node name="ManijaIzquierda" type="CSGSphere3D" parent="." unique_id=632567878]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03, 0.9, 0.27)
+radius = 0.025
+material = SubResource("MatCuerpo")
+
+[node name="ManijaDerecha" type="CSGSphere3D" parent="." unique_id=1468378009]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.03, 0.9, 0.27)
+radius = 0.025
+material = SubResource("MatCuerpo")
+
+[node name="TapaSuperior" type="CSGBox3D" parent="." unique_id=1909414074]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.82, 0)
+size = Vector3(1.06, 0.05, 0.56)
+material = SubResource("MatCuerpo")

@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://8ctqwpu74e4m"]
+
+[ext_resource type="Script" uid="uid://56luyokypewh" path="res://objetos/ModelosProps/ModelosProps/cartera.gd" id="1_p82r1"]
+
+[sub_resource type="StandardMaterial3D" id="MatCuero"]
+albedo_color = Color(0.28, 0.16, 0.08, 1)
+roughness = 0.75
+
+[sub_resource type="StandardMaterial3D" id="MatCostura"]
+albedo_color = Color(0.12, 0.07, 0.04, 1)
+roughness = 0.8
+
+[sub_resource type="StandardMaterial3D" id="MatBroche"]
+albedo_color = Color(0.8, 0.65, 0.25, 1)
+metallic = 0.7
+roughness = 0.3
+
+[sub_resource type="StandardMaterial3D" id="MatTarjeta"]
+albedo_color = Color(0.92, 0.9, 0.85, 1)
+roughness = 0.5
+
+[sub_resource type="StandardMaterial3D" id="MatBillete"]
+albedo_color = Color(0.25, 0.55, 0.35, 1)
+roughness = 0.6
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_8w0r3"]
+size = Vector3(0.12512207, 0.04132666, 0.11618805)
+
+[node name="Cartera" type="Area3D" unique_id=243179644 groups=["recogibles"]]
+script = ExtResource("1_p82r1")
+
+[node name="Cuerpo" type="CSGBox3D" parent="." unique_id=918910698]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.009, 0)
+use_collision = true
+size = Vector3(0.095, 0.018, 0.075)
+material = SubResource("MatCuero")
+
+[node name="Costura" type="CSGBox3D" parent="." unique_id=440416778]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.0095, 0)
+size = Vector3(0.003, 0.019, 0.075)
+material = SubResource("MatCostura")
+
+[node name="Broche" type="CSGCylinder3D" parent="." unique_id=731749460]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.028, 0.019, 0)
+radius = 0.006
+height = 0.004
+material = SubResource("MatBroche")
+
+[node name="Tarjeta" type="CSGBox3D" parent="." unique_id=139746295]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0485, 0.009, 0.015)
+size = Vector3(0.002, 0.045, 0.035)
+material = SubResource("MatTarjeta")
+
+[node name="Billete" type="CSGBox3D" parent="." unique_id=1138030568]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0.02)
+size = Vector3(0.055, 0.001, 0.028)
+material = SubResource("MatBillete")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1338568649]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0045989007, 0.0176423, -0.0010414124)
+shape = SubResource("BoxShape3D_8w0r3")

@@ -1,0 +1,77 @@
+[gd_scene load_steps=4 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatCarton"]
+albedo_color = Color(0.72, 0.55, 0.35, 1)
+roughness = 0.95
+
+[sub_resource type="StandardMaterial3D" id="MatPapel"]
+albedo_color = Color(0.82, 0.8, 0.74, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatPapel2"]
+albedo_color = Color(0.75, 0.72, 0.65, 1)
+roughness = 0.9
+
+[node name="PilaPeriodicos" type="Node3D"]
+
+[node name="CajaBase" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+use_collision = true
+size = Vector3(0.45, 0.02, 0.32)
+material = SubResource("MatCarton")
+
+[node name="CajaFrente" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0.15)
+use_collision = true
+size = Vector3(0.45, 0.16, 0.02)
+material = SubResource("MatCarton")
+
+[node name="CajaFondo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, -0.15)
+use_collision = true
+size = Vector3(0.45, 0.16, 0.02)
+material = SubResource("MatCarton")
+
+[node name="CajaIzquierda" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.215, 0.09, 0)
+use_collision = true
+size = Vector3(0.02, 0.16, 0.28)
+material = SubResource("MatCarton")
+
+[node name="CajaDerecha" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.215, 0.09, 0)
+use_collision = true
+size = Vector3(0.02, 0.16, 0.28)
+material = SubResource("MatCarton")
+
+[node name="EtiquetaReciclaje" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.09, 0.161)
+pixel_size = 0.002
+text = "RECICLAJE"
+font_size = 40
+outline_size = 0
+
+[node name="Periodico1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.03, 0.2, 0.02)
+size = Vector3(0.3, 0.03, 0.22)
+material = SubResource("MatPapel")
+
+[node name="Periodico2" type="CSGBox3D" parent="."]
+transform = Transform3D(0.98, 0, 0.15, 0, 1, 0, -0.15, 0, 0.98, 0.02, 0.235, -0.01)
+size = Vector3(0.28, 0.03, 0.2)
+material = SubResource("MatPapel2")
+
+[node name="Periodico3" type="CSGBox3D" parent="."]
+transform = Transform3D(0.97, 0, -0.2, 0, 1, 0, 0.2, 0, 0.97, -0.02, 0.27, 0.03)
+size = Vector3(0.26, 0.03, 0.19)
+material = SubResource("MatPapel")
+
+[node name="Periodico4" type="CSGBox3D" parent="."]
+transform = Transform3D(0.95, 0, 0.3, 0, 1, 0, -0.3, 0, 0.95, 0.01, 0.305, -0.02)
+size = Vector3(0.22, 0.03, 0.16)
+material = SubResource("MatPapel2")
+
+[node name="Periodico5" type="CSGBox3D" parent="."]
+transform = Transform3D(0.93, 0, -0.35, 0, 1, 0, 0.35, 0, 0.93, -0.01, 0.335, 0.01)
+size = Vector3(0.16, 0.03, 0.13)
+material = SubResource("MatPapel")

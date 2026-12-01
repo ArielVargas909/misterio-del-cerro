@@ -1,0 +1,55 @@
+[gd_scene load_steps=5 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatRojo"]
+albedo_color = Color(0.55, 0.12, 0.1, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatOcre"]
+albedo_color = Color(0.7, 0.5, 0.15, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatNegro"]
+albedo_color = Color(0.1, 0.1, 0.1, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatCrudo"]
+albedo_color = Color(0.75, 0.68, 0.55, 1)
+roughness = 0.9
+
+[node name="Poncho" type="Node3D"]
+
+[node name="Cuerpo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0)
+use_collision = true
+size = Vector3(0.75, 0.9, 0.03)
+material = SubResource("MatCrudo")
+
+[node name="Cuello" type="CSGBox3D" parent="Cuerpo"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.35, 0)
+operation = 2
+size = Vector3(0.14, 0.04, 0.06)
+
+[node name="FranjaRoja1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, 0.017)
+size = Vector3(0.75, 0.08, 0.005)
+material = SubResource("MatRojo")
+
+[node name="FranjaNegra1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.63, 0.017)
+size = Vector3(0.75, 0.04, 0.005)
+material = SubResource("MatNegro")
+
+[node name="FranjaOcre1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 0.017)
+size = Vector3(0.75, 0.08, 0.005)
+material = SubResource("MatOcre")
+
+[node name="FranjaNegra2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.37, 0.017)
+size = Vector3(0.75, 0.04, 0.005)
+material = SubResource("MatNegro")
+
+[node name="FranjaRoja2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.15, 0.017)
+size = Vector3(0.75, 0.08, 0.005)
+material = SubResource("MatRojo")

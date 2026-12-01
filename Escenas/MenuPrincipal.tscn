@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://bkywwrhqp88yw"]
+
+[ext_resource type="Script" uid="uid://bpqkifuomaabg" path="res://Escenas/menu_principal.gd" id="1_menu"]
+[ext_resource type="Texture2D" uid="uid://bck4dh5u2yqqc" path="res://Imagenes/Logo.png" id="2_shwl5"]
+[ext_resource type="Texture2D" uid="uid://d0ckrtb12aw" path="res://Imagenes/fondo.png" id="3_gdyll"]
+[ext_resource type="AudioStream" uid="uid://cd2ifhekx5scw" path="res://Audios/Música Nostálgica - Amor Inca, [Instrumental Andino] [Free Copyright-safe Music].wav" id="4_0qwxx"]
+
+[node name="MenuPrincipal" type="Control" unique_id=1097120239]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_menu")
+logo = ExtResource("2_shwl5")
+fondo = ExtResource("3_gdyll")
+fondo_carga = ExtResource("3_gdyll")
+musica_menu = ExtResource("4_0qwxx")

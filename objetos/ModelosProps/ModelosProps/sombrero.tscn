@@ -1,0 +1,20 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatFieltro"]
+albedo_color = Color(0.22, 0.16, 0.1, 1)
+roughness = 0.85
+
+[node name="Sombrero" type="Node3D"]
+
+[node name="Copa" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+use_collision = true
+radius = 0.11
+height = 0.14
+material = SubResource("MatFieltro")
+
+[node name="Ala" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.01, 0)
+radius = 0.19
+height = 0.02
+material = SubResource("MatFieltro")

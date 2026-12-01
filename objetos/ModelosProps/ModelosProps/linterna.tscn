@@ -1,0 +1,74 @@
+[gd_scene format=3 uid="uid://c23nsfeilsn0t"]
+
+[ext_resource type="Script" uid="uid://djlshhcrlqrrp" path="res://objetos/ModelosProps/ModelosProps/linterna.gd" id="1_owdpa"]
+
+[sub_resource type="StandardMaterial3D" id="MatCuerpo"]
+albedo_color = Color(0.08, 0.08, 0.09, 1)
+metallic = 0.1
+roughness = 0.55
+
+[sub_resource type="StandardMaterial3D" id="MatMetal"]
+albedo_color = Color(0.7, 0.72, 0.75, 1)
+metallic = 0.85
+roughness = 0.25
+
+[sub_resource type="StandardMaterial3D" id="MatLente"]
+albedo_color = Color(0.9, 0.85, 0.5, 0.85)
+roughness = 0.1
+emission_enabled = true
+emission = Color(1, 0.9, 0.6, 1)
+emission_energy_multiplier = 1.5
+
+[sub_resource type="StandardMaterial3D" id="MatBoton"]
+albedo_color = Color(0.55, 0.05, 0.05, 1)
+roughness = 0.4
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+radius = 0.03857422
+height = 0.19915771
+
+[node name="Linterna" type="StaticBody3D" unique_id=1861001383 groups=["recogibles"]]
+script = ExtResource("1_owdpa")
+
+[node name="Cuerpo" type="CSGCylinder3D" parent="." unique_id=691660113]
+transform = Transform3D(1, 0, 0, 0, -0.062291548, 0.99805796, 0, -0.99805796, -0.062291548, 0, 0.10285135, 0.029848311)
+use_collision = true
+radius = 0.018
+height = 0.13
+material = SubResource("MatCuerpo")
+
+[node name="Cabezal" type="CSGCylinder3D" parent="." unique_id=1614164015]
+transform = Transform3D(1, 0, 0, 0, -0.062291548, 0.99805796, 0, -0.99805796, -0.062291548, 0, 0.09802376, -0.04750118)
+radius = 0.024
+height = 0.025
+material = SubResource("MatMetal")
+
+[node name="Lente" type="CSGCylinder3D" parent="." unique_id=1126765267]
+transform = Transform3D(1, 0, 0, 0, -0.062291548, 0.99805796, 0, -0.99805796, -0.062291548, 0, 0.09705824, -0.06297109)
+radius = 0.02
+height = 0.006
+material = SubResource("MatLente")
+
+[node name="Boton" type="CSGCylinder3D" parent="." unique_id=719419467]
+transform = Transform3D(0, 1, 0, 0.062291548, 0, 0.99805796, 0.99805796, 0, -0.062291548, -0.021, 0.10222843, 0.019867724)
+radius = 0.006
+height = 0.01
+material = SubResource("MatBoton")
+
+[node name="Argolla" type="CSGTorus3D" parent="." unique_id=1261648108]
+transform = Transform3D(0, 1, 0, 0.062291548, 0, 0.99805796, 0.99805796, 0, -0.062291548, 0, 0.08656539, 0.08997956)
+inner_radius = 0.005
+outer_radius = 0.011
+material = SubResource("MatMetal")
+
+[node name="Haz" type="SpotLight3D" parent="." unique_id=841480259]
+transform = Transform3D(1, 0, 0, 0, 0.9982277, 0.059508324, 0, -0.059508324, 0.9982277, 0, 0.096809074, -0.06696331)
+light_color = Color(0.8457329, 0.744476, 0.70360047, 1)
+light_energy = 15.395
+spot_range = 11.739
+spot_attenuation = -1.21
+spot_angle = 25.0
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=203884970]
+transform = Transform3D(1, 0, 0, 0, -0.062291548, 0.99805796, 0, -0.99805796, -0.062291548, 0, 0.102095634, 0.01774)
+shape = SubResource("CapsuleShape3D_8w0r3")

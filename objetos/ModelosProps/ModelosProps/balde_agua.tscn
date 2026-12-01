@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://bbap66pj1dvmm"]
+
+[sub_resource type="StandardMaterial3D" id="MatMetal"]
+albedo_color = Color(0.55, 0.55, 0.58, 1)
+metallic = 0.75
+roughness = 0.35
+
+[sub_resource type="StandardMaterial3D" id="MatAgua"]
+albedo_color = Color(0.25, 0.45, 0.55, 0.75)
+metallic = 0.1
+roughness = 0.05
+
+[sub_resource type="CylinderShape3D" id="CylinderShape3D_h4t55"]
+height = 0.2824402
+radius = 0.13623047
+
+[node name="BaldeAgua" type="StaticBody3D" unique_id=900537925 groups=["recogibles"]]
+
+[node name="Cuerpo" type="CSGCylinder3D" parent="." unique_id=802176815]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.14, 0)
+use_collision = true
+radius = 0.14
+height = 0.28
+material = SubResource("MatMetal")
+
+[node name="Agua" type="CSGCylinder3D" parent="." unique_id=1927934110]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.26, 0)
+radius = 0.13
+height = 0.02
+material = SubResource("MatAgua")
+
+[node name="Asa" type="CSGTorus3D" parent="." unique_id=903287202]
+transform = Transform3D(1, 0, 0, 0, 0, 1, 0, -1, 0, 0, 0.3, 0)
+inner_radius = 0.13
+outer_radius = 0.15
+material = SubResource("MatMetal")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1869197323]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.0060759634, 0.14094543, 0)
+shape = SubResource("CylinderShape3D_h4t55")

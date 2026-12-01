@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://bvlgrtxg0gfm6"
+path="res://.godot/imported/Música Nostálgica - Mallku-Young Condor - Música Andina [Instrumental].wav-3280fc0f53486f942ea3f42234d50ca8.sample"
+
+[deps]
+
+source_file="res://Audios/Música Nostálgica - Mallku-Young Condor - Música Andina [Instrumental].wav"
+dest_files=["res://.godot/imported/Música Nostálgica - Mallku-Young Condor - Música Andina [Instrumental].wav-3280fc0f53486f942ea3f42234d50ca8.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

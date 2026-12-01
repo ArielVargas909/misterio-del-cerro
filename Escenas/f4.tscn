@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://ojsbc77bo3xv"]
+
+[ext_resource type="PackedScene" uid="uid://cno5w2jrl7sh2" path="res://Personajes/movimientos/Fmujer2.fbx" id="1_e4omx"]
+[ext_resource type="Script" uid="uid://udua8c7lt42n" path="res://Escenas/f_4.gd" id="1_irbo7"]
+[ext_resource type="Animation" uid="uid://p2oho4sh53h7" path="res://fantasmas/4.res" id="2_irbo7"]
+[ext_resource type="Texture2D" uid="uid://c3gt8xw4ecixi" path="res://Imagenes/f2.png" id="2_kuq3r"]
+[ext_resource type="AudioStream" uid="uid://dc2m3wr05c5wj" path="res://Audios/Sounds of screams - Sonidos de gritos.wav" id="3_uk406"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_apble"]
+animation = &"4/4"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_kuq3r"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_h4t55"]
+states/4_4/node = SubResource("AnimationNodeAnimation_apble")
+states/4_4/position = Vector2(390.8, 67.2)
+transitions = ["Start", "4_4", SubResource("AnimationNodeStateMachineTransition_kuq3r")]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_uk406"]
+_data = {
+&"4": ExtResource("2_irbo7")
+}
+
+[node name="F4" type="CharacterBody3D" unique_id=1097670547]
+transform = Transform3D(-0.07243416, 0, 0.9973732, 0, 1, 0, -0.9973732, 0, -0.07243416, 0, 0, 0)
+script = ExtResource("1_irbo7")
+imagen_screamer = ExtResource("2_kuq3r")
+sonido_screamer = ExtResource("3_uk406")
+
+[node name="Fmujer2" parent="." unique_id=659034921 instance=ExtResource("1_e4omx")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=766135051]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.23172319, 0.75556815, -0.34375644)
+shape = SubResource("CapsuleShape3D_8w0r3")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=471592951]
+root_node = NodePath("../Fmujer2")
+tree_root = SubResource("AnimationNodeStateMachine_h4t55")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1565560202]
+root_node = NodePath("../Fmujer2")
+libraries/4 = SubResource("AnimationLibrary_uk406")

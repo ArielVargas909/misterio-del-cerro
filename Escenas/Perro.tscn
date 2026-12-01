@@ -1,0 +1,44 @@
+[gd_scene format=3 uid="uid://ctlg2s370dty2"]
+
+[ext_resource type="Script" uid="uid://cxdoo5b5txets" path="res://Escenas/perro.gd" id="1_3gnl5"]
+[ext_resource type="PackedScene" uid="uid://ba6k5g50mvh2t" path="res://Personajes/low-poly-joyful-saint-bernard-dog-3d-model-free/source/perroP.glb" id="2_3gnl5"]
+[ext_resource type="AudioStream" uid="uid://8ywyfa2tvgp7" path="res://Audios/1. ALP sounds - ladrido [00∶00∶00].wav" id="2_82u3g"]
+[ext_resource type="AudioStream" uid="uid://cjmxk3du4x4hs" path="res://Audios/Almacén de sonidos - Aullido de perro (1).wav" id="3_82u3g"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+margin = 0.166
+radius = 0.30566406
+height = 0.86690426
+
+[sub_resource type="Environment" id="Environment_4cujy"]
+ambient_light_color = Color(0.41981313, 0.41981313, 0.41981304, 1)
+
+[node name="Perro" type="CharacterBody3D" unique_id=991351011]
+script = ExtResource("1_3gnl5")
+sonido_ladrido = ExtResource("2_82u3g")
+sonido_aullido = ExtResource("3_82u3g")
+speed = 5.0
+regen_energia_por_segundo = 10.0
+minutos_reales_alma = 15.0
+ventana_segundo_ladrido = 5.0
+
+[node name="perroP" parent="." unique_id=1651984881 instance=ExtResource("2_3gnl5")]
+transform = Transform3D(-0.013580783, 0, -0.9999078, 0, 1, 0, 0.9999078, 0, -0.013580783, -0.2022765, 0, 0.19954783)
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=1446442124]
+transform = Transform3D(0.00035244, 0.013576209, -0.99990773, 0.9996632, -0.025951374, 0, -0.025948983, -0.9995711, -0.013580783, -0.20104292, 0.31585172, 0.10872446)
+shape = SubResource("CapsuleShape3D_8w0r3")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=521681516]
+transform = Transform3D(0.99990964, 0, -0.0134440595, 0, 1, 0, 0.0134440595, 0, 0.99990964, -0.19441749, 0.5402857, -0.37908468)
+environment = SubResource("Environment_4cujy")
+far = 119.67
+
+[node name="RayCastRecoger" type="RayCast3D" parent="Camera3D" unique_id=1634938282]
+target_position = Vector3(0, 0, -3)
+
+[node name="HocicoItem" type="Node3D" parent="Camera3D" unique_id=1721437757]
+transform = Transform3D(1, 0, 1.8626451e-09, -5.820766e-11, 1, 2.9802322e-08, 1.8626451e-09, 0, 1, -0.0076086074, -0.11258167, -0.012066156)
+
+[node name="AudioAcciones" type="AudioStreamPlayer3D" parent="." unique_id=1621951764]
+stream = ExtResource("2_82u3g")

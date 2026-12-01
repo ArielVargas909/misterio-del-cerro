@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c0e6bmqhug7uh"
+path="res://.godot/imported/Pizca de Motivación - 1 HORA SONIDOS del BOSQUE NOCTURNO CORTOS para (DORMIR o RELAJARSE) 😴🦉🌕.wav-450912883ddce4d7e91cf1206ed34c7d.sample"
+
+[deps]
+
+source_file="res://Audios/Pizca de Motivación - 1 HORA SONIDOS del BOSQUE NOCTURNO CORTOS para (DORMIR o RELAJARSE) 😴🦉🌕.wav"
+dest_files=["res://.godot/imported/Pizca de Motivación - 1 HORA SONIDOS del BOSQUE NOCTURNO CORTOS para (DORMIR o RELAJARSE) 😴🦉🌕.wav-450912883ddce4d7e91cf1206ed34c7d.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

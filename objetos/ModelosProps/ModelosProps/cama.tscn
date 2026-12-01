@@ -1,0 +1,68 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatMadera"]
+albedo_color = Color(0.42, 0.32, 0.2, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatMimbre"]
+albedo_color = Color(0.65, 0.55, 0.4, 1)
+roughness = 0.9
+
+[node name="Cama" type="Node3D"]
+
+[node name="PataFrenteIzq" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.225, 0.89)
+use_collision = true
+size = Vector3(0.06, 0.45, 0.06)
+material = SubResource("MatMadera")
+
+[node name="PataFrenteDer" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.225, 0.89)
+use_collision = true
+size = Vector3(0.06, 0.45, 0.06)
+material = SubResource("MatMadera")
+
+[node name="PataFondoIzq" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.3, -0.89)
+use_collision = true
+size = Vector3(0.06, 0.6, 0.06)
+material = SubResource("MatMadera")
+
+[node name="PataFondoDer" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.3, -0.89)
+use_collision = true
+size = Vector3(0.06, 0.6, 0.06)
+material = SubResource("MatMadera")
+
+[node name="RielIzquierdo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.42, 0.42, 0)
+use_collision = true
+size = Vector3(0.06, 0.06, 1.8)
+material = SubResource("MatMadera")
+
+[node name="RielDerecho" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.42, 0.42, 0)
+use_collision = true
+size = Vector3(0.06, 0.06, 1.8)
+material = SubResource("MatMadera")
+
+[node name="TravesañoFrente" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, 0.89)
+size = Vector3(0.9, 0.06, 0.06)
+material = SubResource("MatMadera")
+
+[node name="TravesañoFondo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.42, -0.89)
+size = Vector3(0.9, 0.06, 0.06)
+material = SubResource("MatMadera")
+
+[node name="CabeceraTrasera" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.75, -0.89)
+use_collision = true
+size = Vector3(0.88, 0.7, 0.05)
+material = SubResource("MatMadera")
+
+[node name="BaseMimbre" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.46, 0)
+size = Vector3(0.82, 0.02, 1.72)
+material = SubResource("MatMimbre")

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c4utjbm1n0xju"
+path="res://.godot/imported/Sonidos Chingones FX - Susurro fantasmal 4 - efecto de sonido para videos de miedo.wav-42223818a31430123b6298b46625cfeb.sample"
+
+[deps]
+
+source_file="res://Audios/Sonidos Chingones FX - Susurro fantasmal 4 - efecto de sonido para videos de miedo.wav"
+dest_files=["res://.godot/imported/Sonidos Chingones FX - Susurro fantasmal 4 - efecto de sonido para videos de miedo.wav-42223818a31430123b6298b46625cfeb.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

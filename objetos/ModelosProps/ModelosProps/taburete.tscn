@@ -1,0 +1,32 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatMadera"]
+albedo_color = Color(0.4, 0.29, 0.18, 1)
+roughness = 0.9
+
+[node name="Taburete" type="Node3D"]
+
+[node name="Asiento" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.4, 0)
+use_collision = true
+radius = 0.18
+height = 0.04
+material = SubResource("MatMadera")
+
+[node name="Pata1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.19, 0.13)
+use_collision = true
+size = Vector3(0.035, 0.4, 0.035)
+material = SubResource("MatMadera")
+
+[node name="Pata2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.12, 0.19, -0.08)
+use_collision = true
+size = Vector3(0.035, 0.4, 0.035)
+material = SubResource("MatMadera")
+
+[node name="Pata3" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.12, 0.19, -0.08)
+use_collision = true
+size = Vector3(0.035, 0.4, 0.035)
+material = SubResource("MatMadera")

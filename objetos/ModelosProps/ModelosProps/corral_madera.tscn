@@ -1,0 +1,103 @@
+[gd_scene load_steps=2 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatMadera"]
+albedo_color = Color(0.35, 0.24, 0.14, 1)
+roughness = 0.95
+
+[node name="CorralMadera" type="Node3D"]
+
+[node name="PosteEsq1" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.6, -2)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteEsq2" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.6, -2)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteEsq3" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.6, 2)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteEsq4" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.6, 2)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteMedioFrente" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, -2)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteMedioFondo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.6, 2)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteMedioIzq" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.6, 0)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="PosteMedioDer" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.6, 0)
+use_collision = true
+size = Vector3(0.08, 1.2, 0.08)
+material = SubResource("MatMadera")
+
+[node name="RielFrenteBajo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, -2)
+use_collision = true
+size = Vector3(6.2, 0.06, 0.06)
+material = SubResource("MatMadera")
+
+[node name="RielFrenteAlto" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, -2)
+use_collision = true
+size = Vector3(6.2, 0.06, 0.06)
+material = SubResource("MatMadera")
+
+[node name="RielFondoBajo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5, 2)
+use_collision = true
+size = Vector3(6.2, 0.06, 0.06)
+material = SubResource("MatMadera")
+
+[node name="RielFondoAlto" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.0, 2)
+use_collision = true
+size = Vector3(6.2, 0.06, 0.06)
+material = SubResource("MatMadera")
+
+[node name="RielIzqBajo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 0.5, 0)
+use_collision = true
+size = Vector3(0.06, 0.06, 4.2)
+material = SubResource("MatMadera")
+
+[node name="RielIzqAlto" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -3, 1.0, 0)
+use_collision = true
+size = Vector3(0.06, 0.06, 4.2)
+material = SubResource("MatMadera")
+
+[node name="RielDerBajo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 0.5, 0)
+use_collision = true
+size = Vector3(0.06, 0.06, 4.2)
+material = SubResource("MatMadera")
+
+[node name="RielDerAlto" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 3, 1.0, 0)
+use_collision = true
+size = Vector3(0.06, 0.06, 4.2)
+material = SubResource("MatMadera")

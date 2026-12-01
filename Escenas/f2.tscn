@@ -1,0 +1,46 @@
+[gd_scene format=3 uid="uid://bnpnvcorrss5i"]
+
+[ext_resource type="Script" uid="uid://dbj8vbjq6w8mm" path="res://Escenas/f_2.gd" id="1_13h4u"]
+[ext_resource type="PackedScene" uid="uid://mj87ii2u5abh" path="res://Personajes/movimientos/Fhombre2.fbx" id="1_r7bs6"]
+[ext_resource type="Animation" uid="uid://b8fp5k58fgdmq" path="res://fantasmas/2.res" id="2_13h4u"]
+[ext_resource type="Texture2D" uid="uid://c3gt8xw4ecixi" path="res://Imagenes/f2.png" id="2_e5uhu"]
+[ext_resource type="AudioStream" uid="uid://dc2m3wr05c5wj" path="res://Audios/Sounds of screams - Sonidos de gritos.wav" id="3_tkmeg"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+height = 2.3532715
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_ljnm5"]
+animation = &"2/2"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_e5uhu"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_8w0r3"]
+states/2_2/node = SubResource("AnimationNodeAnimation_ljnm5")
+states/2_2/position = Vector2(598.8, 128.8)
+transitions = ["Start", "2_2", SubResource("AnimationNodeStateMachineTransition_e5uhu")]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_tkmeg"]
+_data = {
+&"2": ExtResource("2_13h4u")
+}
+
+[node name="F2" type="CharacterBody3D" unique_id=1608444636]
+script = ExtResource("1_13h4u")
+imagen_screamer = ExtResource("2_e5uhu")
+sonido_screamer = ExtResource("3_tkmeg")
+
+[node name="Fhombre2" parent="." unique_id=1722338748 instance=ExtResource("1_r7bs6")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=505601371]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9390869, 0)
+shape = SubResource("CapsuleShape3D_8w0r3")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=309709959]
+root_node = NodePath("../Fhombre2")
+tree_root = SubResource("AnimationNodeStateMachine_8w0r3")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=1151869311]
+root_node = NodePath("../Fhombre2")
+libraries/2 = SubResource("AnimationLibrary_tkmeg")

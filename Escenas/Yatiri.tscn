@@ -1,0 +1,59 @@
+[gd_scene format=3 uid="uid://bpp477244giie"]
+
+[ext_resource type="Script" uid="uid://xqfiwburxcr" path="res://Escenas/yatiri.gd" id="1_nt60y"]
+[ext_resource type="PackedScene" uid="uid://fxryl1551atv" path="res://Personajes/Yatiri.fbx" id="1_nyx2m"]
+[ext_resource type="Animation" uid="uid://b0d36ricy25mm" path="res://Personajes/movimientos/sentadoY.res" id="2_nt60y"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_8w0r3"]
+
+[sub_resource type="AnimationNodeAnimation" id="AnimationNodeAnimation_nyx2m"]
+animation = &"sentado/sentadoY"
+
+[sub_resource type="AnimationNodeStateMachineTransition" id="AnimationNodeStateMachineTransition_nt60y"]
+advance_mode = 2
+
+[sub_resource type="AnimationNodeStateMachine" id="AnimationNodeStateMachine_8w0r3"]
+states/sentado_sentadoY/node = SubResource("AnimationNodeAnimation_nyx2m")
+states/sentado_sentadoY/position = Vector2(428.4, 97.6)
+transitions = ["Start", "sentado_sentadoY", SubResource("AnimationNodeStateMachineTransition_nt60y")]
+
+[sub_resource type="AnimationLibrary" id="AnimationLibrary_smnbx"]
+_data = {
+&"sentadoY": ExtResource("2_nt60y")
+}
+
+[sub_resource type="SphereShape3D" id="SphereShape3D_8w0r3"]
+radius = 1.2187784
+
+[node name="Yatiri" type="CharacterBody3D" unique_id=18491086]
+script = ExtResource("1_nt60y")
+
+[node name="Yatiri" parent="." unique_id=957150807 instance=ExtResource("1_nyx2m")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="." unique_id=578030640]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.80991685, 0)
+shape = SubResource("CapsuleShape3D_8w0r3")
+
+[node name="AnimationTree" type="AnimationTree" parent="." unique_id=248583770]
+root_node = NodePath("../Yatiri")
+tree_root = SubResource("AnimationNodeStateMachine_8w0r3")
+anim_player = NodePath("../AnimationPlayer")
+
+[node name="AnimationPlayer" type="AnimationPlayer" parent="." unique_id=533135458]
+root_node = NodePath("../Yatiri")
+libraries/sentado = SubResource("AnimationLibrary_smnbx")
+
+[node name="ZonaDeInteraccion" type="Area3D" parent="." unique_id=300964176]
+transform = Transform3D(2, 0, 0, 0, 2, 0, 0, 0, 2, 0, 0.2376709, 0)
+
+[node name="FormaDeZona" type="CollisionShape3D" parent="ZonaDeInteraccion" unique_id=538639159]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.5199294, 0)
+shape = SubResource("SphereShape3D_8w0r3")
+
+[node name="OmniLight3D" type="OmniLight3D" parent="ZonaDeInteraccion" unique_id=1230098446]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 2.4276788, 0)
+light_color = Color(0.779347, 0.6046358, 0.26546246, 1)
+light_energy = 10.24
+omni_range = 23.082
+
+[connection signal="body_entered" from="ZonaDeInteraccion" to="." method="_on_zona_de_interaccion_body_entered"]

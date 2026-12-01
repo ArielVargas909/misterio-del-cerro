@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://c2ei6m8n11ego"
+path="res://.godot/imported/SonidoS 4U - 🔴 sonidos FANTASMAS Halloween para ASUSTAR 🔴 cementerio MALDITO TERRORIFICO miedo y horror RUIDOS.wav-0f5073e4bfb33f377697a6de46d53d79.sample"
+
+[deps]
+
+source_file="res://Audios/SonidoS 4U - 🔴 sonidos FANTASMAS Halloween para ASUSTAR 🔴 cementerio MALDITO TERRORIFICO miedo y horror RUIDOS.wav"
+dest_files=["res://.godot/imported/SonidoS 4U - 🔴 sonidos FANTASMAS Halloween para ASUSTAR 🔴 cementerio MALDITO TERRORIFICO miedo y horror RUIDOS.wav-0f5073e4bfb33f377697a6de46d53d79.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

@@ -1,0 +1,12 @@
+[gd_scene format=3 uid="uid://fjyjf1ugo102"]
+
+[ext_resource type="PackedScene" uid="uid://dp3cgwnhaxqe4" path="res://objetos/70-woodhouse/WoodHouse/WoodHouse.fbx" id="1_u71vx"]
+[ext_resource type="Texture2D" uid="uid://01sg7a122k0v" path="res://objetos/70-woodhouse/WoodHouse/Diffuse.png" id="2_tfl47"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_kfvhr"]
+albedo_texture = ExtResource("2_tfl47")
+
+[node name="WoodHouse" unique_id=167711925 instance=ExtResource("1_u71vx")]
+
+[node name="WoodHouse" parent="." index="0" unique_id=1447024458]
+material_override = SubResource("StandardMaterial3D_kfvhr")

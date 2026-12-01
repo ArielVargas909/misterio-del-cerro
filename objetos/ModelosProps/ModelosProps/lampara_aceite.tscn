@@ -1,0 +1,44 @@
+[gd_scene load_steps=3 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatMetal"]
+albedo_color = Color(0.35, 0.3, 0.2, 1)
+roughness = 0.4
+metallic = 0.5
+
+[sub_resource type="StandardMaterial3D" id="MatVidrio"]
+albedo_color = Color(0.9, 0.8, 0.4, 0.5)
+roughness = 0.1
+metallic = 0.0
+
+[node name="LamparaAceite" type="Node3D"]
+
+[node name="Base" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.02, 0)
+use_collision = true
+radius = 0.06
+height = 0.04
+material = SubResource("MatMetal")
+
+[node name="Deposito" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.08, 0)
+radius = 0.045
+height = 0.08
+material = SubResource("MatVidrio")
+
+[node name="Cuello" type="CSGCylinder3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.135, 0)
+radius = 0.012
+height = 0.03
+material = SubResource("MatMetal")
+
+[node name="Asa" type="CSGTorus3D" parent="."]
+transform = Transform3D(0, 1, 0, -1, 0, 0, 0, 0, 1, 0.05, 0.1, 0)
+inner_radius = 0.008
+outer_radius = 0.025
+material = SubResource("MatMetal")
+
+[node name="Llama" type="OmniLight3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.16, 0)
+light_color = Color(1, 0.75, 0.4, 1)
+light_energy = 1.2
+omni_range = 4.0

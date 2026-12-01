@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dqhng2abngwr7"
+path="res://.godot/imported/ALP sounds - RUGIDO CRIATURA TERROR ｜｜ ALPsounds -- SONIDO MONSTRUO - FANTASMA.wav-244caeb483f7a6c3709858c7e738bb93.sample"
+
+[deps]
+
+source_file="res://Audios/ALP sounds - RUGIDO CRIATURA TERROR ｜｜ ALPsounds -- SONIDO MONSTRUO - FANTASMA.wav"
+dest_files=["res://.godot/imported/ALP sounds - RUGIDO CRIATURA TERROR ｜｜ ALPsounds -- SONIDO MONSTRUO - FANTASMA.wav-244caeb483f7a6c3709858c7e738bb93.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

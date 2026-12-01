@@ -1,0 +1,11 @@
+Model Information:
+* title:	Ruined wall08
+* source:	https://sketchfab.com/3d-models/ruined-wall08-86367789dd234e30a41b152318a01185
+* author:	BNArtCo (https://sketchfab.com/baharnajari)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Ruined wall08" (https://sketchfab.com/3d-models/ruined-wall08-86367789dd234e30a41b152318a01185) by BNArtCo (https://sketchfab.com/baharnajari) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

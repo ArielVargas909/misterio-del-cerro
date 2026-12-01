@@ -1,0 +1,15 @@
+[gd_scene format=3 uid="uid://bcy14air645gk"]
+
+[ext_resource type="PackedScene" uid="uid://bxwiqxgwoh630" path="res://demo/assets/models/RockA.glb" id="1_cqr7t"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_501mi"]
+radius = 3.480957
+height = 6.961914
+
+[node name="RockA" type="Node3D" unique_id=2064689876]
+
+[node name="RockA" parent="." unique_id=318148532 instance=ExtResource("1_cqr7t")]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="RockA" unique_id=570565131]
+transform = Transform3D(0.61965644, 0.016529312, 0.7846992, -0.57269174, 0.6931791, 0.43763816, -0.53670317, -0.7205759, 0.43899906, 0.68845546, -0.10897148, -0.00196743)
+shape = SubResource("CapsuleShape3D_501mi")

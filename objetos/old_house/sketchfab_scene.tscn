@@ -1,0 +1,5 @@
+[gd_scene format=3 uid="uid://de36xvsfbujgc"]
+
+[ext_resource type="PackedScene" uid="uid://ccxrn05emg34f" path="res://objetos/old_house/scene.gltf" id="1_bbuff"]
+
+[node name="Sketchfab_Scene" unique_id=1230761887 instance=ExtResource("1_bbuff")]

@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://dc2m3wr05c5wj"
+path="res://.godot/imported/Sounds of screams - Sonidos de gritos.wav-c9d979f8ad3ef5d54221db4d72768ccb.sample"
+
+[deps]
+
+source_file="res://Audios/Sounds of screams - Sonidos de gritos.wav"
+dest_files=["res://.godot/imported/Sounds of screams - Sonidos de gritos.wav-c9d979f8ad3ef5d54221db4d72768ccb.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

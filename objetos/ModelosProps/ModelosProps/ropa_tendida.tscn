@@ -1,0 +1,56 @@
+[gd_scene load_steps=6 format=3]
+
+[sub_resource type="StandardMaterial3D" id="MatMadera"]
+albedo_color = Color(0.35, 0.24, 0.14, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatCuerda"]
+albedo_color = Color(0.6, 0.55, 0.45, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="MatCamisa"]
+albedo_color = Color(0.75, 0.75, 0.7, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="MatPantalon"]
+albedo_color = Color(0.25, 0.3, 0.45, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="MatTela"]
+albedo_color = Color(0.55, 0.15, 0.12, 1)
+roughness = 0.85
+
+[node name="RopaTendida" type="Node3D"]
+
+[node name="PosteIzquierdo" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.2, 0.75, 0)
+use_collision = true
+size = Vector3(0.06, 1.5, 0.06)
+material = SubResource("MatMadera")
+
+[node name="PosteDerecho" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.2, 0.75, 0)
+use_collision = true
+size = Vector3(0.06, 1.5, 0.06)
+material = SubResource("MatMadera")
+
+[node name="Cuerda" type="CSGCylinder3D" parent="."]
+transform = Transform3D(0, 0, 1, 0, 1, 0, -1, 0, 0, 0, 1.45, 0)
+radius = 0.008
+height = 2.4
+material = SubResource("MatCuerda")
+
+[node name="Camisa" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -0.7, 1.15, 0)
+size = Vector3(0.35, 0.5, 0.02)
+material = SubResource("MatCamisa")
+
+[node name="Pantalon" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.1, 0)
+size = Vector3(0.3, 0.6, 0.02)
+material = SubResource("MatPantalon")
+
+[node name="TelaRoja" type="CSGBox3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.65, 1.2, 0)
+size = Vector3(0.4, 0.4, 0.015)
+material = SubResource("MatTela")

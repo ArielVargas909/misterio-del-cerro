@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://cjmxk3du4x4hs"
+path="res://.godot/imported/Almacén de sonidos - Aullido de perro (1).wav-e34d6502850ee7dcaff348fb88a09b49.sample"
+
+[deps]
+
+source_file="res://Audios/Almacén de sonidos - Aullido de perro (1).wav"
+dest_files=["res://.godot/imported/Almacén de sonidos - Aullido de perro (1).wav-e34d6502850ee7dcaff348fb88a09b49.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

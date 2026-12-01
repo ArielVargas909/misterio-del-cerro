@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://hpf7qjedputp"]
+
+[ext_resource type="PackedScene" uid="uid://chnsg2jmupfid" path="res://objetos/objects/pine-tree-2/scene.gltf" id="1_jroom"]
+
+[node name="Arbol1" type="StaticBody3D" unique_id=990461480]
+
+[node name="Sketchfab_Scene2" parent="." unique_id=612288093 instance=ExtResource("1_jroom")]

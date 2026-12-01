@@ -1,0 +1,273 @@
+[remap]
+
+importer="scene"
+importer_version=1
+type="PackedScene"
+uid="uid://d0xaks5oqnf3w"
+path="res://.godot/imported/scene.gltf-4c87e1f7ae5959207c62b2b88c90ca25.scn"
+
+[deps]
+
+source_file="res://objetos/objects/old-well/scene.gltf"
+dest_files=["res://.godot/imported/scene.gltf-4c87e1f7ae5959207c62b2b88c90ca25.scn"]
+
+[params]
+
+nodes/root_type="StaticBody3D"
+nodes/root_name="OldWell"
+nodes/root_script=null
+mesh_library/use_node_names_as_mesh_names=false
+array_mesh/deduplicate_surfaces=true
+nodes/apply_root_scale=true
+nodes/root_scale=0.8
+nodes/import_as_skeleton_bones=false
+nodes/use_name_suffixes=true
+nodes/use_node_type_suffixes=true
+meshes/ensure_tangents=true
+meshes/generate_lods=true
+meshes/create_shadow_meshes=true
+meshes/light_baking=1
+meshes/lightmap_texel_size=0.2
+meshes/force_disable_compression=false
+skins/use_named_skins=true
+animation/import=true
+animation/fps=30
+animation/trimming=false
+animation/remove_immutable_tracks=true
+animation/import_rest_as_RESET=false
+import_script/path=""
+materials/extract=0
+materials/extract_format=0
+materials/extract_path=""
+_subresources={
+"materials": {
+"ConcreteNMetal": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-well/textures/ConcreteNMetal.tres",
+"use_external/path": "uid://hdt24w31gc41"
+},
+"Wood1": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-well/textures/Wood1.tres",
+"use_external/path": "uid://dc0m0p32ya4l0"
+},
+"Wood2": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-well/textures/Wood2.tres",
+"use_external/path": "uid://b0ittnye5242n"
+},
+"Wood3": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-well/textures/Wood3.tres",
+"use_external/path": "uid://cr5ivglejnnsf"
+},
+"Wood4": {
+"use_external/enabled": true,
+"use_external/fallback_path": "res://objetos/objects/old-well/textures/Wood4.tres",
+"use_external/path": "uid://7l84iewxkte2"
+}
+},
+"nodes": {
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/BenchSupport1_low_001/BenchSupport1_low_001_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/BenchSupport2_low_001/BenchSupport2_low_001_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/Bench_low_001/Bench_low_001_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/ConcreteRing_low_001/ConcreteRing_low_001_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorHingeAxisBottom_low_002/DoorHingeAxisBottom_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorHingeAxisTop_low_002/DoorHingeAxisTop_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorHingeLeftBottom_low_002/DoorHingeLeftBottom_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorHingeLeftTop_low_002/DoorHingeLeftTop_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorHingeRightBottom_low_002/DoorHingeRightBottom_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorHingeRightTop_low_002/DoorHingeRightTop_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorPlank1_low_002/DoorPlank1_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorPlank2_low_002/DoorPlank2_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorPlank3_low_002/DoorPlank3_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorPlank5_low_002/DoorPlank5_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/DoorPlank6_low_002/DoorPlank6_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/HandleNut_low_001/HandleNut_low_001_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/HandleRotating_low_001/HandleRotating_low_001_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/HandleScrew_low_001/HandleScrew_low_001_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/Handle_low_001/Handle_low_001_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/LogRotating_low_002/LogRotating_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/LogSupportLeft_low_001/LogSupportLeft_low_001_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/LogSupportRight_low_002/LogSupportRight_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankDecorLeft1_low_002/PlankDecorLeft1_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankDecorRight1_low_002/PlankDecorRight1_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankDecorRight2_low_002/PlankDecorRight2_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInclineFrontTop_low_002/PlankInclineFrontTop_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront1_low_002/PlankInlcineFront1_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront2_low_002/PlankInlcineFront2_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront3_low_002/PlankInlcineFront3_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront4_low_002/PlankInlcineFront4_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront5_low_002/PlankInlcineFront5_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront6_low_002/PlankInlcineFront6_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineFront7_low_002/PlankInlcineFront7_low_002_Wood1_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear1_low_002/PlankInlcineRear1_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear2_low_002/PlankInlcineRear2_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear3_low_002/PlankInlcineRear3_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear4_low_002/PlankInlcineRear4_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear5_low_002/PlankInlcineRear5_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear6_low_002/PlankInlcineRear6_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear7_low_002/PlankInlcineRear7_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankInlcineRear8_low_002/PlankInlcineRear8_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft1_low_002/PlankLeft1_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft2_low_002/PlankLeft2_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft3_low_002/PlankLeft3_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft4_low_002/PlankLeft4_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft5_low_002/PlankLeft5_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft6_low_002/PlankLeft6_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft7_low_002/PlankLeft7_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankLeft8_low_002/PlankLeft8_low_002_Wood4_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight1_low_002/PlankRight1_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight2_low_002/PlankRight2_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight3_low_002/PlankRight3_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight4_low_002/PlankRight4_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight5_low_002/PlankRight5_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight6_low_002/PlankRight6_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight7_low_002/PlankRight7_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRight8_low_002/PlankRight8_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRoofHorizontal_low_002/PlankRoofHorizontal_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankRoofVertical_low_002/PlankRoofVertical_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankSupportFront_low_002/PlankSupportFront_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankSupportLeft_low_002/PlankSupportLeft_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankSupportRear_low_002/PlankSupportRear_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/PlankSupportRight_low_002/PlankSupportRight_low_002_Wood3_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/RopeKnot_low_002/RopeKnot_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/RopeSpinned_low_002/RopeSpinned_low_002_Wood2_0": {
+"generate/physics": true
+},
+"PATH:Sketchfab_model/OldWell_fbx/RootNode/TinPlate_low_002/TinPlate_low_002_ConcreteNMetal_0": {
+"generate/physics": true
+}
+}
+}
+gltf/naming_version=2
+gltf/embedded_image_handling=1
+gltf/texture_map_mode=0

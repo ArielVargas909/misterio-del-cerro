@@ -1,0 +1,24 @@
+[remap]
+
+importer="wav"
+type="AudioStreamWAV"
+uid="uid://ll7vybyf6w6b"
+path="res://.godot/imported/Sonidos del Alma - Música Andina para el Alma ｜ Relájate y Siente la Magia de los Andes.wav-78c2e4c46680c5dfe754bc09d494e491.sample"
+
+[deps]
+
+source_file="res://Audios/Sonidos del Alma - Música Andina para el Alma ｜ Relájate y Siente la Magia de los Andes.wav"
+dest_files=["res://.godot/imported/Sonidos del Alma - Música Andina para el Alma ｜ Relájate y Siente la Magia de los Andes.wav-78c2e4c46680c5dfe754bc09d494e491.sample"]
+
+[params]
+
+force/8_bit=false
+force/mono=false
+force/max_rate=false
+force/max_rate_hz=44100
+edit/trim=false
+edit/normalize=false
+edit/loop_mode=0
+edit/loop_begin=0
+edit/loop_end=-1
+compress/mode=2

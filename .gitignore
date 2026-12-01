@@ -1,0 +1,16 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+*.zip
+export_presets.cfg
+*.tmp
+
+# Basura descargada
+*.exe
+*.descarga
+~*.dll
+Personajes/Mixamo_files/
+objetos/godot-forest-demo-*/
+
+# ZIPs (redundante por si acaso)
+*.zip
